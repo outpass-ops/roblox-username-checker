@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+livres.txt
+checados.txt
+achados.txt
+lista.txt
